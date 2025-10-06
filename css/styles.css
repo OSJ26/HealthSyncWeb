@@ -1,0 +1,161 @@
+/* General Reset & Font */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #FAF3E0;
+  color: #444444;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #4C7D7E;
+  padding: 1rem 2rem;
+}
+
+/* Buttons */
+.btn-primary-custom {
+  background-color: #39797B;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.3rem;
+  transition: background-color 0.3s;
+  font-weight: 500;
+}
+
+.btn-primary-custom:hover {
+  background-color: #2C5F61;
+  color: #fff;
+}
+
+/* Hero Section */
+.main-content {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #2C4A4A;
+}
+
+.hero-subtext {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: auto;
+  color: #444444;
+}
+
+/* Footer */
+.footer {
+  background-color: #4C7D7E;
+  color: white;
+  text-align: center;
+}
+
+/* Page background */
+.auth-bg {
+  background: linear-gradient(to bottom right, #FDF6EC, #E1EFE6);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Auth Card styling */
+.auth-card {
+  border: none;
+}
+
+/* Left section image styling */
+.bg-auth-image {
+  background-color: #EAF3F0;
+}
+
+/* Theme colors */
+.text-main {
+  color: #5B7553;
+}
+
+.btn-main {
+  background-color: #6CB4A9;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.btn-main:hover {
+  background-color: #5B9C90;
+}
+
+.text-link {
+  color: #6CB4A9;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+/* Split hero layout */
+.hero-split {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: calc(100vh - 100px); /* leaving space for navbar/footer */
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  gap: 2rem;
+  background-color: #FDF6EC;
+}
+
+/* Left Section */
+.hero-left {
+  flex: 1 1 400px;
+  max-width: 600px;
+  color: #3A3A3A;
+}
+
+.hero-left h1 {
+  font-size: 3rem;
+  color: #5B7553;
+  margin-bottom: 1rem;
+}
+
+.hero-left p {
+  font-size: 1.2rem;  
+  margin-bottom: 2rem;
+}
+
+.btn-get-started {
+  background-color: #6CB4A9;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.btn-get-started:hover {
+  background-color: #5b9b91;
+}
+
+/* Right Section */
+.hero-right {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img-split {
+  max-width: 40%;
+  height: 20%;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}

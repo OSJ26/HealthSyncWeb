@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - HealthSync</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="auth-bg">
+  <main class="d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card auth-card shadow-lg rounded-4 overflow-hidden d-flex flex-row" style="max-width: 800px; width: 100%;">
+      
+      <!-- Left Section (Optional Image) -->
+      <div class="d-none d-md-flex bg-auth-image flex-fill align-items-center justify-content-center p-4">
+        <img src="../images/Login-bro.png" alt="Login Illustration" class="img-fluid" style="max-height: 300px;">
+      </div>
+      
+      <!-- Right Section (Form) -->
+      <div class="flex-fill p-5 bg-white">
+        <h2 class="text-main text-center mb-4">Welcome Back</h2>
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label text-secondary">Email</label>
+            <input type="email" class="form-control rounded-pill" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label text-secondary">Password</label>
+            <input type="password" class="form-control rounded-pill" id="password" required>
+          </div>
+          <div class="d-grid gap-2">
+            <button type="submit" class="btn btn-main rounded-pill">Login</button>
+          </div>
+           <p class="text-center mt-3 mb-0 small">Forgot password? <a href="forgot-password.html" class="text-link">Reset here</a></p>
+          <p class="text-center mt-3 mb-0 small">Don't have an account? 
+            <a href="register.html" class="text-link">Register</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
